@@ -1,1 +1,122 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCjxpbWcgc3JjPSJzdGF0aWMvYXNzZXRzL2xvZ28uc3ZnIiBhbHQ9ItmF2LPYp9ixIiB3aWR0aD0iOTYiIGhlaWdodD0iOTYiPgoKIyDZhdmO2LPYp9ixIHwgTWFzYXIKCiMjIyDZhdi02LHZiNi52YMg2LnZhNmJINin2YTZhdiz2KfYsSDYp9mE2LXYrdmK2K0KCtmF2YbYtdipINi52LHYqNmK2KkgKFJUTCkg2YTYpdiv2KfYsdipINin2YTZhdi02KfYsdmK2Lkg2YjYp9mE2YXZh9in2YUg2YjYp9mE2KrYs9mE2YrZhdin2Kog2YjYp9mE2YXYrdin2K/Yq9in2KrYjArZhdio2YbZitipINio2YAgTm9kZS5qcyAqKtio2YTYpyDYo9mKINiq2KjYudmK2KfYqiDYrtin2LHYrNmK2KkqKiDigJQg2YTYpyDYrti32YjYqSDYqNmG2KfYoSDZiNmE2KcgYG5wbSBpbnN0YWxsYNiMCtmB2YLYtyBOb2RlINmI2YLYp9i52K/YqSBTUUxpdGUg2KfZhNmF2K/Zhdis2Kkg2YHZitmHLgoKPC9kaXY+CgrCq9mF2LPYp9ixwrsg2YjZj9mE2K/YqiDZhdmGINin2K3YqtmK2KfYrCDYrdmC2YrZgtmKOiDZgdix2YrZgiDYtdi62YrYsSDZitit2KrYp9isINij2YYg2YrYsdmJINmF2YfYp9mF2Ycg2YjYqtiz2YTZitmF2KfYqtmHINmI2YXYrdin2K/Yq9in2KrZhwrZgdmKINmF2YPYp9mGINmI2KfYrdiv2Iwg2KjZiNin2KzZh9ipINi52LHYqNmK2Kkg2YPYp9mF2YTYqdiMINiv2YjZhiDYqti52YLZitivINij2K/ZiNin2Kog2KXYr9in2LHYqSDYp9mE2YXYtNin2LHZiti5INin2YTZg9io2YrYsdipCtmI2K/ZiNmGINin2LTYqtix2KfZg9in2Kog2LTZh9ix2YrYqS4g2LTYutmR2YTZh9inINi52YTZiSDYo9mKINiu2KfYr9mFIE5vZGXYjCDYrti12ZHYtSDYp9iz2YXZh9inINmI2LTYudin2LHZh9inINmI2KPZhNmI2KfZhtmH2KfYjArYo9mG2LTYpiDYrdiz2KfYqNin2Kog2YHYsdmK2YLZg9iMINmI2KfYqNiv2KMg2KfZhNi52YXZhCDZgdmKINiv2YLYp9im2YIuCgojIyDYp9mE2YXZhdmK2LLYp9iqCgotICoq2KfZhNmF2YfYp9mFKio6INil2YbYtNin2KEg2YjYqtmI2YPZitmEINin2YTZhdmH2KfZhSDZhNmE2YXZiNi42YHZitmG2Iwg2KPZiNmE2YjZitin2KrYjCDYqtmI2KfYsdmK2K4g2KjYr9in2YrYqSDZiNiq2LPZhNmK2YXYjCDYqtio2LnZitin2Kog2KjZitmGINin2YTZhdmH2KfZhdiMINmF2LHYp9it2YQg2LHYptmK2LPZitipIChNaWxlc3RvbmVzKdiMINmF2LHZgdmC2KfYqiDZhdmGINin2YTZhdiv2YrYsdiMINmI2K3YsNmBINmG2YfYp9im2YouCi0gKirYp9mE2KrYs9mE2YrZhdin2Kog2YjYp9mE2YXYsdin2KzYudipKio6INin2YTZhdmI2LjZgSDZitiz2YTZkdmFINmF2YTZgdmL2Kcg2Ygv2KPZiCDZhdmE2KfYrdi42KnYjCDZiNin2YTZhdiv2YrYsSDZiti52KrZhdivINij2Ygg2YrYt9mE2Kgg2KrYudiv2YrZhNmL2Kcg2YXYuSDZhdmE2KfYrdi42KnYjCDZhdi5INiz2KzZhCDYpdi12K/Yp9ix2KfYqiDZiNij2K3Yr9in2Ksg2YTZg9mEINmF2YfZhdipLgotICoq2KrZgtiv2YUg2KrZhNmC2KfYptmKKio6INmG2LPYqNipINiq2YLYr9mFINin2YTZhdmH2YXYqSDYqtmP2K3Ys9ioINmF2YYg2KfZhNmI2YLYqtiMINmI2KfZhNiq2LPZhNmK2YUg2YrYrNi52YTZh9inIDEwMCUg2KjYp9mG2KrYuNin2LEg2KfZhNmF2LHYp9is2LnYqS4KLSAqKtis2K/ZiNmEINiy2YXZhtmKIEdhbnR0INi52LHYqNmKIFJUTCoqINmF2KzZhdmR2Lkg2K3Ys9ioINin2YTYtNiu2LXYjCDZhdi5INmF2KTYtNix2KfYqiBLUEkg2YHZiiDZhNmI2K3YqSDYp9mE2YXYr9mK2LEuCi0gKirZhdit2KfYr9ir2KfYqioqOiDZhdit2KfYr9ir2Kkg2KzZhdin2LnZitipINmE2YTZhdi02LHZiNi5INmI2YXYrdin2K/Yq9in2Kog2YHYsdiv2YrYqdiMINmF2Lkg2YXZhNmB2KfYqiDZiNix2LPYp9im2YQg2LXZiNiq2YrYqSDZiNmG2YjYp9mB2LAg2YXZhtio2KvZgtipLgotICoq2KXYtNi52KfYsdin2KoqKjog2K/Yp9iu2YQg2KfZhNmF2YbYtdip2Iwg2YjYp9iu2KrZitin2LHZitmL2Kcg2LnYqNixINin2YTYqNix2YrYryDYp9mE2KXZhNmD2KrYsdmI2YbZiiAoU01UUCkg2YXYuSDYtdmG2K/ZiNmCINil2LHYs9in2YQg2YjYpdi52KfYr9ipINmF2K3Yp9mI2YTYqSDYqtmE2YLYp9im2YrYqS4KLSAqKtij2K/ZiNin2LEg2LTZgdin2YHYqSoqOiDZhdi02LHZgSDYudin2YUgYGFkbWluYCAo2KXYr9in2LHYqSDYp9mE2K3Ys9in2KjYp9iqINmI2KfZhNi12YTYp9it2YrYp9iqKdiMINmF2K/ZitixINmF2LTYsdmI2LkgYG1hbmFnZXJgICjYp9mE2YXZh9in2YUg2YjYp9mE2YXYsdin2KzYudipKdiMINmI2YXZiNi42YEgYGVtcGxveWVlYCAo2YXZh9in2YXZhyDZiNiq2LPZhNmK2YXYp9iq2YcpLiDZg9mEINin2YTYrdiz2KfYqNin2Kog2LjYp9mH2LHYqSDZhNmE2YHYsdmK2YLYjCDZiNmD2YQg2KXYrNix2KfYoSDZiti42YfYsSDYqNin2LPZhSDYtdin2K3YqNmHINin2YTYrdmC2YrZgtmKLgotICoq2K3Ys9in2KjYp9iqINii2YXZhtipKio6INmD2YTZhdin2Kog2YXYsdmI2LEg2YXYtNmB2LHYqSAoUEJLREYyKdiMINis2YTYs9in2Kog2KjZg9mI2YPZitiyIEh0dHBPbmx52Iwg2YjYpdis2KjYp9ixINiq2LrZitmK2LEg2YPZhNmF2Kkg2KfZhNmF2LHZiNixINin2YTZhdik2YLYqtipINi52YbYryDYo9mI2YQg2K/YrtmI2YQg2LnZhtivINi22KjYtyBgSU5JVElBTF9QQVNTV09SRGAuCi0gKirZhdiq2KzYp9mI2KjYqSoqINmF2Lkg2KfZhNis2YjYp9mEINmI2KfZhNi02KfYtNin2Kog2KfZhNi12LrZitix2KkuCgojIyDZhNmC2LfYp9iqINmF2YYg2KfZhNmF2YbYtdipCgojIyMg2YTZiNit2Kkg2KfZhNmF2K/ZitixINmI2YXYpNi02LHYp9iqINin2YTZhdi02LHZiNi5CiFb2YTZiNit2Kkg2KfZhNmF2K/ZitixINmB2Yog2YXYs9in2LFdKGRvY3Mvc2NyZWVuc2hvdHMvZGFzaGJvYXJkLnBuZykKCiMjIyDYp9mE2KzYr9mI2YQg2KfZhNiy2YXZhtmKIEdhbnR0CiFb2KfZhNis2K/ZiNmEINin2YTYstmF2YbZiiDZgdmKINmF2LPYp9ixXShkb2NzL3NjcmVlbnNob3RzL2dhbnR0LnBuZykKCiMjIyDYp9mE2YXYrdin2K/Yq9in2KoKIVvZhdit2KfYr9ir2KfYqiDYp9mE2YHYsdmK2YIg2YHZiiDZhdiz2KfYsV0oZG9jcy9zY3JlZW5zaG90cy9jaGF0LnBuZykKCiMjINin2YTYqti02LrZitmEINmF2K3ZhNmK2YvYpwoK2KfZhNmF2KrYt9mE2Kgg2KfZhNmI2K3ZitivOiAqKk5vZGUuanMgMjIuNSDYo9mIINij2K3Yr9irKiogKNmK2Y/Zgdi22ZHZhCAyNCkuCgpgYGBiYXNoCmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vd2lkZXJyYXNkYWdlbmN5LWFpL21hc2FyLXByb2plY3QtcGxhdGZvcm0uZ2l0CmNkIG1hc2FyLXByb2plY3QtcGxhdGZvcm0Kbm9kZSBzZXJ2ZXIuanMKYGBgCgrYq9mFINin2YHYqtitIDxodHRwOi8vbG9jYWxob3N0OjMwMDA+INmI2LPYrNmR2YQg2KfZhNiv2K7ZiNmEINio2KPYrdivINin2YTYrdiz2KfYqNin2Kog2KfZhNiq2KzYsdmK2KjZitipLgoK2LnZhtivINij2YjZhCDYqti02LrZitmEINiq2Y/Zhti02KMg2KfZhNit2LPYp9io2KfYqiDYp9mE2KrYrNix2YrYqNmK2Kkg2YjYqNmK2KfZhtin2Kog2YjZh9mF2YrYqSAo2YXZh9in2YUg2YjZhdit2KfYr9ir2KfYqikg2KrZhNmC2KfYptmK2YvYpyDZgdmKINmF2KzZhNivIGBkYXRhL2AuINmE2KrYudi32YrZhCDYp9mE2KjZitin2YbYp9iqINin2YTZiNmH2YXZitipINi22LkgYFNFRURfREVNT19EQVRBPTBgLgoKIyMg2KfZhNit2LPYp9io2KfYqiDYp9mE2KrYrNix2YrYqNmK2KkKCnwg2KfYs9mFINin2YTZhdiz2KrYrtiv2YUgfCDYp9mE2K/ZiNixIHwg2YPZhNmF2Kkg2KfZhNmF2LHZiNixIHwKfC0tLXwtLS18LS0tfAp8IGBhZG1pbmAgfCDZhdi02LHZgSDYudin2YUgKEFkbWluKSB8IGBkZW1vMTIzNGAgfAp8IGBtYW5hZ2VyYCB8INmF2K/ZitixINin2YTZhdi02LHZiNi5IHwgYGRlbW8xMjM0YCB8CnwgYGVtcGxveWVlMWAgfCDZhdmI2LjZgSB8IGBkZW1vMTIzNGAgfAp8IGBlbXBsb3llZTJgIHwg2YXZiNi42YEgfCBgZGVtbzEyMzRgIHwKfCBgZW1wbG95ZWUzYCB8INmF2YjYuNmBIHwgYGRlbW8xMjM0YCB8Cgo+IOKaoO+4jyAqKtiq2K3YsNmK2LEqKjog2YPZhNmF2KkgYGRlbW8xMjM0YCDZhdi52YTZhtipINmH2YbYpyDZhNmE2KrYrNix2KjYqSDZgdmC2LcuINmC2KjZhCDYo9mKINin2LPYqtiu2K/Yp9mFINit2YLZitmC2Yog2LrZitmR2LEg2YPZhNmF2KfYqiDZhdix2YjYsSDZg9mEINin2YTYrdiz2KfYqNin2KrYjCDYo9mIINin2YTYo9mB2LbZhDog2KfYrdiw2YEg2YXYrNmE2K8gYGRhdGEvYCDZiNin2LbYqNi3IGBJTklUSUFMX1BBU1NXT1JEYCDYqNmD2YTZhdipINmC2YjZitipINmC2KjZhCDYo9mI2YQg2KrYtNi62YrZhNiMINmB2YrZj9is2KjYsSDZg9mEINmF2LPYqtiu2K/ZhSDYudmE2Ykg2KrYutmK2YrYsdmH2Kcg2KPZiNmEINiv2K7ZiNmELiDZiNmK2YXZg9mGINmE2YTZhdi02LHZgSDYp9mE2LnYp9mFINil2YbYtNin2KEg2K3Ys9in2KjYp9iqINit2YLZitmC2YrYqSDZiNiq2LnYt9mK2YQg2KfZhNiq2KzYsdmK2KjZitipINmF2YYg2LXZgdit2KkgKirYpdiv2KfYsdipINin2YTYrdiz2KfYqNin2KoqKi4KCiMjINin2YTYpdi52K/Yp9iv2KfYqiAo2YXYqti62YrYsdin2Kog2KfZhNio2YrYptipKQoK2KfZhtiz2K4gYC5lbnYuZXhhbXBsZWAg2KXZhNmJIGAuZW52YCDYo9mIINi22Lkg2KfZhNmC2YrZhSDZgdmKINmF2KrYutmK2LHYp9iqINio2YrYptipINin2YTYp9iz2KrYttin2YHYqS4g2KPZh9mF2YfYpzoKCnwg2KfZhNmF2KrYutmK2LEgfCDYp9mE2YjYtdmBIHwKfC0tLXwtLS18CnwgYEFQUF9OQU1FYCB8INin2LPZhSDYp9mE2YXZhti12Kkg2KfZhNi42KfZh9ixINmB2Yog2KfZhNmI2KfYrNmH2Kkg2YjYp9mE2KjYsdmK2K8gKNin2YTYp9mB2KrYsdin2LbZijog2YXYs9in2LEpIHwKfCBgUE9SVGAgLyBgSE9TVGAgfCDZhdmG2YHYsCDZiNmF2LbZitmBINin2YTYqti02LrZitmEICjYp9mE2KfZgdiq2LHYp9i22YogMzAwMCkgfAp8IGBJTklUSUFMX1BBU1NXT1JEYCB8INmD2YTZhdipINmF2LHZiNixINmF2KTZgtiq2Kkg2YTZhNit2LPYp9io2KfYqiDYudmG2K8g2KPZiNmEINiq2LTYutmK2YQgfAp8IGBTRUVEX0RFTU9fREFUQWAgfCDYstix2Lkg2KfZhNio2YrYp9mG2KfYqiDYp9mE2KrYrNix2YrYqNmK2KkgKGAxYC9gMGApIHwKfCBgREFUQV9ESVJgIC8gYERCX1BBVEhgIHwg2YXZg9in2YYg2YLYp9i52K/YqSDYp9mE2KjZitin2YbYp9iqINmI2KfZhNmF2LHZgdmC2KfYqiAo2KfZhNin2YHYqtix2KfYttmKIGAuL2RhdGFgKSB8CnwgYFRaX09GRlNFVF9IT1VSU2AgfCDZgdix2YIg2KfZhNiq2YjZgtmK2Kog2LnZhiBVVEMgKNin2YTYp9mB2KrYsdin2LbZiiBgM2ApIHwKfCBgQ09PS0lFX1NFQ1VSRWAgfCDZgdi52ZHZhNmH2KcgKGAxYCkg2LnZhtivINin2YTYqti02LrZitmEINiu2YTZgSBIVFRQUyB8CnwgYEFQUF9CQVNFX1VSTGAgfCDYsdin2KjYtyDYp9mE2YXZhti12Kkg2KfZhNmF2LPYqtiu2K/ZhSDZgdmKINix2LPYp9im2YQg2KfZhNio2LHZitivIHwKfCBgU01UUF8qYCB8INil2LnYr9in2K/Yp9iqINil2LTYudin2LHYp9iqINin2YTYqNix2YrYryDYp9mE2KfYrtiq2YrYp9ix2YrYqSAo2KfYqtix2YPZh9inINmB2KfYsdi62Kkg2YTYqti52LfZitmE2YfYpykgfAp8IGBNQVhfVVBMT0FEX01CYCB8INin2YTYrdivINin2YTYo9mC2LXZiSDZhNit2KzZhSDYp9mE2YXZhNmBINin2YTZhdix2YHZiNi5IHwKCiMjINin2YTYqtiu2LXZiti1CgotICoq2KfZhNin2LPZhSDZiNin2YTZiNi12YEqKjog2YXZhiDYr9in2K7ZhCDYp9mE2YXZhti12KkgKNin2YTYpdi52K/Yp9iv2KfYqiDihpAg2KfYs9mFINin2YTZhdi02LHZiNi5KSDYo9mIINi52KjYsSBgQVBQX05BTUVgLgotICoq2KfZhNi02LnYp9ixKio6INin2LPYqtio2K/ZhCBgc3RhdGljL2Fzc2V0cy9sb2dvLnN2Z2Ag2KjYtNi52KfYsdmDICjZiti42YfYsSDZgdmKINiq2LPYrNmK2YQg2KfZhNiv2K7ZiNmEINmI2KfZhNi02LHZiti3INin2YTYrNin2YbYqNmKINmI2KPZitmC2YjZhtipINin2YTZhdiq2LXZgditKS4KLSAqKtin2YTYo9mE2YjYp9mGINmI2KfZhNiu2LfZiNi3Kio6INi52K/ZkdmEINmF2KrYutmK2LHYp9iqIENTUyDZgdmKINij2LnZhNmJIGBzdGF0aWMvc3R5bGVzLmNzc2AuCi0gKirYp9mE2K3Ys9in2KjYp9iqINmI2KfZhNij2K/ZiNin2LEqKjog2YXZhiDYtdmB2K3YqSAqKtil2K/Yp9ix2Kkg2KfZhNit2LPYp9io2KfYqioqINio2K3Ys9in2KggYGFkbWluYCDigJQg2KXZhti02KfYoSDZiNiq2LnYr9mK2YQg2YjYqti52LfZitmEINin2YTYrdiz2KfYqNin2Kog2YjYsdmB2Lkg2KfZhNi12YjYsSDYp9mE2LTYrti12YrYqS4KCiMjINin2YTZhti02LEKCtij2Yog2KfYs9iq2LbYp9mB2Kkg2KrYr9i52YUgTm9kZS5qcyAyMi41KyDYqti52YXZhDog2LbYuSBgc2VydmVyLmpzYCDZiGBwYWNrYWdlLmpzb25gINmI2YXYrNmE2K8gYHN0YXRpYy9gINmB2Yog2KzYsNixINin2YTYqti32KjZitmC2Iwg2YjYo9mF2LEg2KfZhNiq2LTYutmK2YQgYG5vZGUgc2VydmVyLmpzYCAo2KPZiCBgbnBtIHN0YXJ0YCnYjCDZiNin2LbYqNi3INmF2KrYutmK2LHYp9iqINin2YTYqNmK2KbYqdiMINmI2YHYudmR2YQgSFRUUFMg2YXYuSBgQ09PS0lFX1NFQ1VSRT0xYC4g2YrZj9mB2LbZkdmEINi22KjYtyBgREFUQV9ESVJgINmE2YXYs9in2LEg2K7Yp9ix2Kwg2YXYrNmE2K8g2KfZhNiq2LfYqNmK2YIg2K3YqtmJINiq2KjZgtmJINin2YTYqNmK2KfZhtin2Kog2KjYudivINiq2K3Yr9mK2Ksg2KfZhNmD2YjYr9iMINmI2YbYs9iuINmF2KzZhNivINin2YTYqNmK2KfZhtin2Kog2KfYrdiq2YrYp9i32YrZi9inINiv2YjYsdmK2YvYpy4KCiMjINiq2YbYqNmK2YfYp9iqINij2YXYp9mGINmC2KjZhCDYp9mE2KfYs9iq2K7Yr9in2YUg2KfZhNil2YbYqtin2KzZigoKMS4g2LrZitmR2LEg2YPZhNmF2KfYqiDZhdix2YjYsSDYp9mE2K3Ys9in2KjYp9iqINin2YTYqtis2LHZitio2YrYqSDYo9mIINi52LfZkdmE2YfYp9iMINmI2YTYpyDYqtmG2LTYsSDYp9mE2YXZhti12Kkg2KjZg9mE2YXYqSBgZGVtbzEyMzRgLgoyLiDYtNi62ZHZhNmH2Kcg2K7ZhNmBIEhUVFBTINmB2YLYt9iMINmF2LkgYENPT0tJRV9TRUNVUkU9MWAuCjMuINmE2Kcg2KrYsdmB2Lkg2YXZhNmBIGAuZW52YCDYo9mIINmF2KzZhNivIGBkYXRhL2Ag2KXZhNmJIEdpdCAo2YXZiNis2YjYr9in2YYg2YHZiiBgLmdpdGlnbm9yZWApLgo0LiDYrtiwINmG2LPYrtmL2Kcg2KfYrdiq2YrYp9i32YrYqSDYr9mI2LHZitipINmF2YYg2YXYrNmE2K8g2KfZhNio2YrYp9mG2KfYqiAo2YLYp9i52K/YqSBTUUxpdGUgKyDYp9mE2YXYsdmB2YLYp9iqKS4KNS4g2LHYp9is2Lkg2LXZhNin2K3Zitin2Kog2KfZhNij2K/ZiNin2LEg2YLYqNmEINiv2LnZiNipINmB2LHZitmC2YM6INin2YTZhdi02LHZgSDYp9mE2LnYp9mFINmK2LHZiSDZiNmK2K/ZitixINmD2YQg2LTZitihLgoKIyMg2KfZhNio2YbZitipCgpgYGAKc2VydmVyLmpzICAgICAgICAgICAg2KfZhNiu2KfYr9mFINmD2KfZhdmE2YvYpyAoQVBJICsg2YLYp9i52K/YqSBTUUxpdGUgKyDYqNix2YrYryBTTVRQINin2K7YqtmK2KfYsdmKKQpzdGF0aWMvaW5kZXguaHRtbCAgICDYtdmB2K3YqSDYp9mE2K/YrtmI2YQKc3RhdGljL2FwcC5qcyAgICAgICAg2YjYp9is2YfYqSDYp9mE2YXYs9iq2K7Yr9mFCnN0YXRpYy9zdHlsZXMuY3NzICAgINin2YTYqti12YXZitmFCnN0YXRpYy9hc3NldHMvICAgICAgINin2YTYtNi52KfYsQpkb2NzL3NjcmVlbnNob3RzLyAgICDZhNmC2LfYp9iqINi02KfYtNipINmE2YTYqtmI2KvZitmCCmBgYAoKIyMg2KfZhNmF2KTZhNmBCgrYt9mI2ZHYsdmH2KcgKipNT0FNRU4qKiDigJQg2YXZhti12Kkg2LnYsdio2YrYqSDYqNiz2YrYt9ipINmE2KXYr9in2LHYqSDYp9mE2YXYtNin2LHZiti52Iwg2YXZgdiq2YjYrdipINin2YTZhdi12K/YsSDZhNmK2LPYqtmB2YrYryDZhdmG2YfYpyDYo9mKINmB2LHZitmCLgoKIyMg2KfZhNiq2LHYrtmK2LUKCk1JVCDigJQg2KfZhti42LEg2YXZhNmBIFtMSUNFTlNFXShMSUNFTlNFKS4g2YrZhdmD2YbZgyDYp9iz2KrYrtiv2KfZhSDCq9mF2LPYp9ixwrsg2YjYqti52K/ZitmE2YfYpyDZiNmG2LTYsdmH2Kcg2KjYrdix2YrYqSDZhdi5INin2YTYrdmB2KfYuCDYudmE2Ykg2KXYtNi52KfYsSDYp9mE2KrYsdiu2YrYtS4K
+<div align="center">
+
+<img src="static/assets/logo.svg" alt="مسار" width="96" height="96">
+
+# مَسار | Masar
+
+### مشروعك على المسار الصحيح
+
+منصة عربية (RTL) لإدارة المشاريع والمهام والتسليمات والمحادثات،
+مبنية بـ Node.js **بلا أي تبعيات خارجية** — لا خطوة بناء ولا `npm install`،
+فقط Node وقاعدة SQLite المدمجة فيه.
+
+</div>
+
+«مسار» وُلدت من احتياج حقيقي: فريق صغير يحتاج أن يرى مهامه وتسليماته ومحادثاته
+في مكان واحد، بواجهة عربية كاملة، دون تعقيد أدوات إدارة المشاريع الكبيرة
+ودون اشتراكات شهرية. شغّلها على أي خادم Node، خصّص اسمها وشعارها وألوانها،
+أنشئ حسابات فريقك، وابدأ العمل في دقائق.
+
+## المميزات
+
+- **المهام**: إنشاء وتوكيل المهام للموظفين، أولويات، تواريخ بداية وتسليم، تبعيات بين المهام، مراحل رئيسية (Milestones)، مرفقات من المدير، وحذف نهائي.
+- **التسليمات والمراجعة**: الموظف يسلّم ملفًا و/أو ملاحظة، والمدير يعتمد أو يطلب تعديلًا مع ملاحظة، مع سجل إصدارات وأحداث لكل مهمة.
+- **تقدم تلقائي**: نسبة تقدم المهمة تُحسب من الوقت، والتسليم يجعلها 100% بانتظار المراجعة.
+- **جدول زمني Gantt عربي RTL** مجمّع حسب الشخص، مع مؤشرات KPI في لوحة المدير.
+- **محادثات**: محادثة جماعية للمشروع ومحادثات فردية، مع ملفات ورسائل صوتية ونوافذ منبثقة.
+- **إشعارات**: داخل المنصة، واختياريًا عبر البريد الإلكتروني (SMTP) مع صندوق إرسال وإعادة محاولة تلقائية.
+- **أدوار شفافة**: مشرف عام `admin` (إدارة الحسابات والصلاحيات)، مدير مشروع `manager` (المهام والمراجعة)، وموظف `employee` (مهامه وتسليماته). كل الحسابات ظاهرة للفريق، وكل إجراء يظهر باسم صاحبه الحقيقي.
+- **حسابات آمنة**: كلمات مرور مشفرة (PBKDF2)، جلسات بكوكيز HttpOnly، وإجبار تغيير كلمة المرور المؤقتة عند أول دخول عند ضبط `INITIAL_PASSWORD`.
+- **متجاوبة** مع الجوال والشاشات الصغيرة.
+
+## لقطات من المنصة
+
+### لوحة المدير ومؤشرات المشروع
+![لوحة المدير في مسار](docs/screenshots/dashboard.jpg)
+
+### الجدول الزمني Gantt
+![الجدول الزمني في مسار](docs/screenshots/gantt.jpg)
+
+### المحادثات
+![محادثات الفريق في مسار](docs/screenshots/chat.jpg)
+
+## التشغيل محليًا
+
+المتطلب الوحيد: **Node.js 22.5 أو أحدث** (يُفضّل 24).
+
+```bash
+git clone https://github.com/widerrasdagency-ai/masar-project-platform.git
+cd masar-project-platform
+node server.js
+```
+
+ثم افتح <http://localhost:3000> وسجّل الدخول بأحد الحسابات التجريبية.
+
+عند أول تشغيل تُنشأ الحسابات التجريبية وبيانات وهمية (مهام ومحادثات) تلقائيًا في مجلد `data/`. لتعطيل البيانات الوهمية ضع `SEED_DEMO_DATA=0`.
+
+## الحسابات التجريبية
+
+| اسم المستخدم | الدور | كلمة المرور |
+|---|---|---|
+| `admin` | مشرف عام (Admin) | `demo1234` |
+| `manager` | مدير المشروع | `demo1234` |
+| `employee1` | موظف | `demo1234` |
+| `employee2` | موظف | `demo1234` |
+| `employee3` | موظف | `demo1234` |
+
+> ⚠️ **تحذير**: كلمة `demo1234` معلنة هنا للتجربة فقط. قبل أي استخدام حقيقي غيّر كلمات مرور كل الحسابات، أو الأفضل: احذف مجلد `data/` واضبط `INITIAL_PASSWORD` بكلمة قوية قبل أول تشغيل، فيُجبر كل مستخدم على تغييرها أول دخول. ويمكن للمشرف العام إنشاء حسابات حقيقية وتعطيل التجريبية من صفحة **إدارة الحسابات**.
+
+## الإعدادات (متغيرات البيئة)
+
+انسخ `.env.example` إلى `.env` أو ضع القيم في متغيرات بيئة الاستضافة. أهمها:
+
+| المتغير | الوصف |
+|---|---|
+| `APP_NAME` | اسم المنصة الظاهر في الواجهة والبريد (الافتراضي: مسار) |
+| `PORT` / `HOST` | منفذ ومضيف التشغيل (الافتراضي 3000) |
+| `INITIAL_PASSWORD` | كلمة مرور مؤقتة للحسابات عند أول تشغيل |
+| `SEED_DEMO_DATA` | زرع البيانات التجريبية (`1`/`0`) |
+| `DATA_DIR` / `DB_PATH` | مكان قاعدة البيانات والمرفقات (الافتراضي `./data`) |
+| `TZ_OFFSET_HOURS` | فرق التوقيت عن UTC (الافتراضي `3`) |
+| `COOKIE_SECURE` | فعّلها (`1`) عند التشغيل خلف HTTPS |
+| `APP_BASE_URL` | رابط المنصة المستخدم في رسائل البريد |
+| `SMTP_*` | إعدادات إشعارات البريد الاختيارية (اتركها فارغة لتعطيلها) |
+| `MAX_UPLOAD_MB` | الحد الأقصى لحجم الملف المرفوع |
+
+## التخصيص
+
+- **الاسم والوصف**: من داخل المنصة (الإعدادات ← اسم المشروع) أو عبر `APP_NAME`.
+- **الشعار**: استبدل `static/assets/logo.svg` بشعارك (يظهر في تسجيل الدخول والشريط الجانبي وأيقونة المتصفح).
+- **الألوان والخطوط**: عدّل متغيرات CSS في أعلى `static/styles.css`.
+- **الحسابات والأدوار**: من صفحة **إدارة الحسابات** بحساب `admin` — إنشاء وتعديل وتعطيل الحسابات ورفع الصور الشخصية.
+
+## النشر
+
+أي استضافة تدعم Node.js 22.5+ تعمل: ضع `server.js` و`package.json` ومجلد `static/` في جذر التطبيق، وأمر التشغيل `node server.js` (أو `npm start`)، واضبط متغيرات البيئة، وفعّل HTTPS مع `COOKIE_SECURE=1`. يُفضّل ضبط `DATA_DIR` لمسار خارج مجلد التطبيق حتى تبقى البيانات بعد تحديث الكود، ونسخ مجلد البيانات احتياطيًا دوريًا.
+
+## تنبيهات أمان قبل الاستخدام الإنتاجي
+
+1. غيّر كلمات مرور الحسابات التجريبية أو عطّلها، ولا تنشر المنصة بكلمة `demo1234`.
+2. شغّلها خلف HTTPS فقط، مع `COOKIE_SECURE=1`.
+3. لا ترفع ملف `.env` أو مجلد `data/` إلى Git (موجودان في `.gitignore`).
+4. خذ نسخًا احتياطية دورية من مجلد البيانات (قاعدة SQLite + المرفقات).
+5. راجع صلاحيات الأدوار قبل دعوة فريقك: المشرف العام يرى ويدير كل شيء.
+
+## البنية
+
+```
+server.js            الخادم كاملًا (API + قاعدة SQLite + بريد SMTP اختياري)
+static/index.html    صفحة الدخول
+static/app.js        واجهة المستخدم
+static/styles.css    التصميم
+static/assets/       الشعار
+docs/screenshots/    لقطات شاشة للتوثيق
+```
+
+## المؤلف
+
+طوّرها **MOAMEN** — منصة عربية بسيطة لإدارة المشاريع، مفتوحة المصدر ليستفيد منها أي فريق.
+
+## الترخيص
+
+MIT — انظر ملف [LICENSE](LICENSE). يمكنك استخدام «مسار» وتعديلها ونشرها بحرية مع الحفاظ على إشعار الترخيص.
