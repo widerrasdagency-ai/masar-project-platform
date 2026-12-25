@@ -1,1 +1,15 @@
-IyDYp9mE2KjZitin2YbYp9iqINin2YTZhdit2YTZitipICjZgtin2LnYr9ipIFNRTGl0ZSDZiNin2YTZhdmE2YHYp9iqINin2YTZhdix2YHZiNi52Kkg2YjYp9mE2LXZiNixKQpkYXRhLwp1cGxvYWRzLwoqLmRiCiouZGItd2FsCiouZGItc2htCgojINin2YTYo9iz2LHYp9ixINmI2KfZhNil2LnYr9in2K/Yp9iqINin2YTZhdit2YTZitipCi5lbnYKLmVudi4qCiEuZW52LmV4YW1wbGUKCm5vZGVfbW9kdWxlcy8KKi5sb2cKLkRTX1N0b3JlCg==
+# البيانات المحلية (قاعدة SQLite والملفات المرفوعة والصور)
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+
+# الأسرار والإعدادات المحلية
+.env
+.env.*
+!.env.example
+
+node_modules/
+*.log
+.DS_Store
